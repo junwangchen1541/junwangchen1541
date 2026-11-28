@@ -23,8 +23,8 @@
 ### 🌐 开源项目贡献
 
 - **[华为昇腾 Ascend / op-plugin](https://gitcode.com/Ascend/op-plugin)** — 开源贡献者
-  - **Issue 负责人**：[Issue #622](https://gitcode.com/Ascend/op-plugin/issues/622)，负责问题跟进、分析与修复。
-  - **代码贡献**：[PR #6147](https://gitcode.com/Ascend/op-plugin/pulls/6147)，提交问题修复代码。
+  - **Issue 负责人**：[Issue #622](https://gitcode.com/Ascend/op-plugin/issues/622)，负责算子效率问题跟进、分析与修复。
+  - **代码贡献**：[PR #6147](https://gitcode.com/Ascend/op-plugin/pulls/6147)，完善对应算子可用性检查的按需初始化与缓存。
   - 参与华为昇腾算子生态开源项目维护与缺陷修复。
 
 ### 🏆 竞赛奖项
